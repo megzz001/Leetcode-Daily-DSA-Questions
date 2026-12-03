@@ -123,15 +123,18 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3310-remove-methods-from-project](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3310-remove-methods-from-project](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3310-remove-methods-from-project](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3310-remove-methods-from-project) |
 ## Backtracking
 |  |
@@ -165,4 +168,12 @@
 |  |
 | ------- |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
