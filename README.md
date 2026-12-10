@@ -11,6 +11,7 @@
 | [1386-cinema-seat-allocation](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1406-stone-game-iii) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2295-replace-elements-in-an-array](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2301-match-substring-after-replacement) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -29,6 +30,7 @@
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1260-shift-2d-grid) |
+| [2295-replace-elements-in-an-array](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## String
 |  |
@@ -90,6 +92,7 @@
 | [0001-two-sum](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0013-roman-to-integer) |
 | [1386-cinema-seat-allocation](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1386-cinema-seat-allocation) |
+| [2295-replace-elements-in-an-array](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2301-match-substring-after-replacement) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
