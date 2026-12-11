@@ -44,6 +44,7 @@
 | [3348-smallest-divisible-digit-product-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3501-maximize-active-section-with-trade-ii) |
+| [3983-subsequence-after-one-replacement](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Enumeration
 |  |
 | ------- |
@@ -186,4 +187,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2301-match-substring-after-replacement) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
