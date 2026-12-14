@@ -10,6 +10,7 @@
 | [1260-shift-2d-grid](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1260-shift-2d-grid) |
 | [1386-cinema-seat-allocation](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1406-stone-game-iii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2295-replace-elements-in-an-array](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2301-match-substring-after-replacement) |
@@ -25,6 +26,7 @@
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1260-shift-2d-grid) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Simulation
 |  |
@@ -111,6 +113,7 @@
 | [0877-stone-game](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1406-stone-game-iii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Game Theory
 |  |
 | ------- |
