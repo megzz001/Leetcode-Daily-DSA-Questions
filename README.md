@@ -24,6 +24,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Matrix
 |  |
 | ------- |
@@ -55,6 +56,7 @@
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3499-maximize-active-section-with-trade-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
