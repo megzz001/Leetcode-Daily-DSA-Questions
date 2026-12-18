@@ -18,6 +18,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -119,6 +120,7 @@
 | [1140-stone-game-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1406-stone-game-iii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Game Theory
 |  |
@@ -167,6 +169,7 @@
 |  |
 | ------- |
 | [1140-stone-game-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1140-stone-game-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Ordered Set
 |  |
 | ------- |
@@ -202,4 +205,8 @@
 |  |
 | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3983-subsequence-after-one-replacement) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
