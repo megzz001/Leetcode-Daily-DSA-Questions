@@ -48,6 +48,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2262-total-appeal-of-a-string](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2301-match-substring-after-replacement) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -108,6 +109,7 @@
 | [0001-two-sum](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0013-roman-to-integer) |
 | [1386-cinema-seat-allocation](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1386-cinema-seat-allocation) |
+| [2262-total-appeal-of-a-string](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2301-match-substring-after-replacement) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -130,6 +132,7 @@
 | [1406-stone-game-iii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1406-stone-game-iii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Game Theory
