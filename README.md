@@ -79,6 +79,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0013-roman-to-integer) |
+| [0319-bulb-switcher](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0319-bulb-switcher) |
 | [0877-stone-game](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1406-stone-game-iii) |
@@ -231,4 +232,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
