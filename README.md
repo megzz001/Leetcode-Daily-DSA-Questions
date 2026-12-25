@@ -80,6 +80,7 @@
 | [0009-palindrome-number](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0013-roman-to-integer) |
 | [0319-bulb-switcher](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1406-stone-game-iii) |
@@ -155,12 +156,14 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3310-remove-methods-from-project) |
@@ -195,6 +198,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
