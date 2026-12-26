@@ -27,6 +27,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Matrix
 |  |
@@ -41,6 +42,7 @@
 | [1260-shift-2d-grid](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3842-toggle-light-bulbs](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -97,6 +99,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -121,6 +124,7 @@
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
