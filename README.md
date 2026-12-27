@@ -43,6 +43,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3842-toggle-light-bulbs](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -59,6 +60,7 @@
 | [3499-maximize-active-section-with-trade-i](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Enumeration
 |  |
@@ -92,6 +94,7 @@
 | [3348-smallest-divisible-digit-product-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3536-maximum-product-of-two-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3894-traffic-signal-color](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
