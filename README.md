@@ -186,6 +186,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3310-remove-methods-from-project) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Backtracking
