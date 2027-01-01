@@ -75,6 +75,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0278-first-bad-version) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3501-maximize-active-section-with-trade-ii) |
 ## Segment Tree
@@ -263,4 +264,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/megzz001/Leetcode-Daily-DSA-Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
